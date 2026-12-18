@@ -1,14 +1,6 @@
 import React from 'react';
 import { FiGithub, FiTwitter, FiExternalLink } from 'react-icons/fi';
 
-const SolanaIcon: React.FC<{ className?: string }> = ({ className = "w-4 h-4" }) => (
-  <svg className={className} viewBox="0 0 397.7 311.7" fill="currentColor">
-    <path d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 237.9z"/>
-    <path d="M64.6 3.8C67.1 1.4 70.4 0 73.8 0h317.4c5.8 0 8.7 7 4.6 11.1L333.1 73.8c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1L64.6 3.8z"/>
-    <path d="M333.1 120.1c-2.4-2.4-5.7-3.8-9.2-3.8H6.5c-5.8 0-8.7 7-4.6 11.1l62.7 62.7c2.4 2.4 5.7 3.8 9.2 3.8h317.4c5.8 0 8.7-7 4.6-11.1l-62.7-62.7z"/>
-  </svg>
-);
-
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
@@ -27,6 +19,8 @@ const Footer: React.FC = () => {
     legal: [
       { name: 'Privacy Policy', href: '/privacy', isExternal: false, openInNewTab: true },
       { name: 'Terms of Service', href: '/terms', isExternal: false, openInNewTab: true },
+      { name: 'Support', href: 'https://jackygu2006.github.io/prosandcons-legal/support.html', isExternal: true, openInNewTab: true },
+      { name: 'EULA', href: 'https://jackygu2006.github.io/prosandcons-legal/eula.html', isExternal: true, openInNewTab: true },
     ]
   };
 
@@ -76,7 +70,7 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-2">
             <div className="flex items-center space-x-3 mb-6">
               <img 
-                src="/images/logo.png" 
+                src="/images/app-icon.png" 
                 alt="Pros And Cons AI" 
                 className="h-10 w-10 rounded-lg"
               />
@@ -149,20 +143,7 @@ const Footer: React.FC = () => {
               © {currentYear} ProsAndCons. All rights reserved.
             </div>
             
-            <div className="flex items-center space-x-6">
-              
-              {/* Support Solana */}
-              <a
-                href="https://solana.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center space-x-2 text-gray-400 hover:text-purple-400 transition-colors duration-300"
-                title="Support Solana"
-              >
-                <SolanaIcon className="w-4 h-4" />
-                <span className="text-sm">Support Solana</span>
-              </a>
-            </div>
+            <div />
           </div>
         </div>
       </div>

@@ -27,7 +27,7 @@ const Header: React.FC = () => {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <img 
-              src="/images/logo.png" 
+              src="/images/app-icon.png" 
               alt="Pros And Cons AI" 
               className="h-8 w-8 rounded-lg"
             />
