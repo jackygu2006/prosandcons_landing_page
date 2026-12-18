@@ -4,9 +4,10 @@ import { ThemeProvider } from './contexts/ThemeContext';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
 import FeaturesSection from './components/FeaturesSection';
-import TestimonialsSection from './components/TestimonialsSection';
-import PricingSection from './components/PricingSection';
-import RoadmapSection from './components/RoadmapSection';
+import ScreenshotsSection from './components/ScreenshotsSection';
+import HowItWorksSection from './components/HowItWorksSection';
+import FAQSection from './components/FAQSection';
+import BottomCtaSection from './components/BottomCtaSection';
 import Footer from './components/Footer';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsOfService from './components/TermsOfService';
@@ -15,9 +16,10 @@ const HomePage: React.FC = () => (
   <main>
     <HeroSection />
     <FeaturesSection />
-    <TestimonialsSection />
-    <PricingSection />
-    <RoadmapSection />
+    <ScreenshotsSection />
+    <HowItWorksSection />
+    <FAQSection />
+    <BottomCtaSection />
   </main>
 );
 

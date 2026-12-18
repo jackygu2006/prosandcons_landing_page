@@ -5,22 +5,18 @@ const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   const footerLinks = {
-    company: [
-      { name: 'About', href: '#about', isExternal: false },
-      { name: 'Blog', href: '#blog', isExternal: false },
-      { name: 'Careers', href: '#careers', isExternal: false },
-      { name: 'Contact', href: '#contact', isExternal: false }
-    ],
     product: [
       { name: 'Features', href: '#features', isExternal: false },
-      { name: 'Pricing', href: '#pricing', isExternal: false },
-      { name: 'Roadmap', href: '#roadmap', isExternal: false }
+      { name: 'Screenshots', href: '#screenshots', isExternal: false },
+      { name: 'How it works', href: '#how-it-works', isExternal: false },
+      { name: 'FAQ', href: '#faq', isExternal: false },
     ],
     legal: [
       { name: 'Privacy Policy', href: '/privacy', isExternal: false, openInNewTab: true },
       { name: 'Terms of Service', href: '/terms', isExternal: false, openInNewTab: true },
       { name: 'Support', href: 'https://jackygu2006.github.io/prosandcons-legal/support.html', isExternal: true, openInNewTab: true },
       { name: 'EULA', href: 'https://jackygu2006.github.io/prosandcons-legal/eula.html', isExternal: true, openInNewTab: true },
+      { name: 'Contact', href: 'mailto:guqianfeng@gmail.com', isExternal: true, openInNewTab: false },
     ]
   };
 
@@ -65,7 +61,7 @@ const Footer: React.FC = () => {
   return (
     <footer className="bg-gray-900 dark:bg-black text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand Section */}
           <div className="lg:col-span-2">
             <div className="flex items-center space-x-3 mb-6">
@@ -97,18 +93,6 @@ const Footer: React.FC = () => {
                 </a>
               ))}
             </div>
-          </div>
-
-          {/* Company Links */}
-          <div>
-            <h3 className="text-lg font-semibold mb-6">Company</h3>
-            <ul className="space-y-3">
-              {footerLinks.company.map((link) => (
-                <li key={link.name}>
-                  {renderLink(link)}
-                </li>
-              ))}
-            </ul>
           </div>
 
           {/* Product Links */}

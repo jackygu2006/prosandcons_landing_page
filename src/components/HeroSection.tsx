@@ -60,16 +60,16 @@ const HeroSection: React.FC = () => {
           {/* Stats */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-gray-200 dark:border-dark-border">
             <div className="text-center">
-              <div className="text-3xl font-bold text-neon-blue">10K+</div>
-              <div className="text-gray-600 dark:text-gray-400">Debates Analyzed</div>
+              <div className="text-3xl font-bold text-neon-blue">40</div>
+              <div className="text-gray-600 dark:text-gray-400">Debate Roles</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold text-neon-purple">95%</div>
-              <div className="text-gray-600 dark:text-gray-400">User Satisfaction</div>
+              <div className="text-3xl font-bold text-neon-purple">24</div>
+              <div className="text-gray-600 dark:text-gray-400">Personalities</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold text-neon-pink">24/7</div>
-              <div className="text-gray-600 dark:text-gray-400">AI Availability</div>
+              <div className="text-3xl font-bold text-neon-pink">22</div>
+              <div className="text-gray-600 dark:text-gray-400">Language Styles</div>
             </div>
           </div>
         </div>
