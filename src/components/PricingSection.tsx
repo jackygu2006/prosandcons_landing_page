@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiCheck, FiX, FiStar } from 'react-icons/fi';
+import { FiCheck, FiX } from 'react-icons/fi';
 
 interface PricingFeature {
   name: string;
