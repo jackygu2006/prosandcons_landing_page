@@ -11,6 +11,8 @@ import BottomCtaSection from './components/BottomCtaSection';
 import Footer from './components/Footer';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsOfService from './components/TermsOfService';
+import PayPage from './components/PayPage';
+import DownloadPage from './components/DownloadPage';
 
 const HomePage: React.FC = () => (
   <main>
@@ -45,6 +47,8 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/privacy" element={<PrivacyPolicyPage />} />
             <Route path="/terms" element={<TermsOfServicePage />} />
+            <Route path="/pay" element={<PayPage />} />
+            <Route path="/download" element={<DownloadPage />} />
           </Routes>
           <Footer />
         </div>
