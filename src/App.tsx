@@ -13,6 +13,7 @@ import PrivacyPolicy from './components/PrivacyPolicy';
 import TermsOfService from './components/TermsOfService';
 import PayPage from './components/PayPage';
 import DownloadPage from './components/DownloadPage';
+import RefundPolicy from './components/RefundPolicy';
 
 const HomePage: React.FC = () => (
   <main>
@@ -28,6 +29,12 @@ const HomePage: React.FC = () => (
 const PrivacyPolicyPage: React.FC = () => (
   <main>
     <PrivacyPolicy />
+  </main>
+);
+
+const RefundPolicyPage: React.FC = () => (
+  <main>
+    <RefundPolicy />
   </main>
 );
 
@@ -47,6 +54,7 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/privacy" element={<PrivacyPolicyPage />} />
             <Route path="/terms" element={<TermsOfServicePage />} />
+            <Route path="/refund" element={<RefundPolicyPage />} />
             <Route path="/pay" element={<PayPage />} />
             <Route path="/download" element={<DownloadPage />} />
           </Routes>

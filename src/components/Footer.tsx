@@ -14,6 +14,7 @@ const Footer: React.FC = () => {
     legal: [
       { name: 'Privacy Policy', href: '/privacy', isExternal: false, openInNewTab: true },
       { name: 'Terms of Service', href: '/terms', isExternal: false, openInNewTab: true },
+      { name: 'Refund Policy', href: '/refund', isExternal: false, openInNewTab: true },
       { name: 'Support', href: 'https://jackygu2006.github.io/prosandcons-legal/support.html', isExternal: true, openInNewTab: true },
       { name: 'EULA', href: 'https://jackygu2006.github.io/prosandcons-legal/eula.html', isExternal: true, openInNewTab: true },
       { name: 'Contact', href: 'mailto:guqianfeng@gmail.com', isExternal: true, openInNewTab: false },

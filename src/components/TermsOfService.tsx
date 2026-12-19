@@ -27,7 +27,7 @@ const TermsOfService: React.FC = () => {
             professional advice. The free trial lasts 3 days with 30 AI replies per day.
             After that a subscription is required and allows 500 AI replies per day.
             Subscriptions renew automatically and can be cancelled in your App Store or
-            Google Play settings. Payments and refunds are handled by Apple or Google.
+            Google Play settings. Payments and refunds are handled by Apple or Google, or by Paddle for subscriptions bought on the web from the Android APK.
           </p>
         </Callout>
       }
@@ -197,7 +197,41 @@ const TermsOfService: React.FC = () => {
         </LI>
       </UL>
 
-      <H3>5.5 Price changes</H3>
+      <H3>5.5 Subscriptions (Android APK / Paddle web checkout)</H3>
+      <UL>
+        <LI>
+          <strong>Where this applies.</strong> The Android APK distributed directly from
+          prosandcons.ai is not sold through Google Play. For those subscriptions the
+          payment is processed by <strong>Paddle.com</strong> as our merchant of record.
+        </LI>
+        <LI>
+          <strong>Plans and price.</strong> Monthly and yearly plans are offered at the
+          prices shown on the Paddle checkout page at the time of purchase (US$6.99 per
+          month; US$69.99 per year, with a first-year price of US$49.99 for new
+          subscribers). Prices are in USD.
+        </LI>
+        <LI>
+          <strong>Payment.</strong> Payment is charged to the payment method you provide
+          at Paddle checkout. We do not receive or store your full payment card details.
+        </LI>
+        <LI>
+          <strong>Renewal.</strong> The subscription renews automatically unless you
+          cancel at least 24 hours before the end of the current period.
+        </LI>
+        <LI>
+          <strong>Managing and cancelling.</strong> You can manage or cancel in the
+          Paddle customer portal (Settings → Manage subscription in the App). Cancelling
+          stops future charges; you keep access until the end of the period you have
+          already paid for.
+        </LI>
+        <LI>
+          <strong>Refunds.</strong> Refunds are handled by Paddle under our{' '}
+          <A to="/refund">Refund Policy</A>. You can also contact us at{' '}
+          <Email address="guqianfeng@gmail.com" />.
+        </LI>
+      </UL>
+
+      <H3>5.6 Price changes</H3>
       <P>
         We may change subscription prices from time to time. Where required, the store
         will ask you to confirm a new price before it applies to you. If you do not
