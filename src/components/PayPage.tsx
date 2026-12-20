@@ -18,9 +18,12 @@ const API = 'https://ios-api.prosandcons.ai/api';
 const PayPage: React.FC = () => {
   const [state, setState] = useState<'loading' | 'ready' | 'error' | 'done'>('loading');
   const [message, setMessage] = useState('');
+  const [returnToPwa, setReturnToPwa] = useState(false);
 
   useEffect(() => {
-    const ptxn = new URLSearchParams(window.location.search).get('_ptxn');
+    const params = new URLSearchParams(window.location.search);
+    setReturnToPwa(params.get('return') === 'pwa');
+    const ptxn = params.get('_ptxn');
     if (!ptxn) {
       setState('error');
       setMessage('Missing transaction. Please go back to the app and tap Subscribe again.');
@@ -90,9 +93,19 @@ const PayPage: React.FC = () => {
         )}
         {state === 'done' && (
           <p className="text-gray-600 dark:text-gray-300">
-            Payment complete. You can now close this page and return to the app — your subscription will activate
-            automatically.
+            Payment complete. Your subscription will activate automatically.{' '}
+            {returnToPwa
+              ? 'Return to the web app to keep going.'
+              : 'You can now close this page and return to the app.'}
           </p>
+        )}
+        {returnToPwa && (
+          <a
+            href="https://app.prosandcons.ai/paywall?paddle=return"
+            className="inline-block mt-6 px-5 py-3 rounded-full bg-black text-white dark:bg-white dark:text-black font-semibold"
+          >
+            返回 AI开杠 · Back to AI开杠
+          </a>
         )}
         {state === 'error' && (
           <div>
