@@ -104,7 +104,7 @@ const PayPage: React.FC = () => {
             href="https://app.prosandcons.ai/paywall?paddle=return"
             className="inline-block mt-6 px-5 py-3 rounded-full bg-black text-white dark:bg-white dark:text-black font-semibold"
           >
-            返回 AI开杠 · Back to AI开杠
+            返回 AI斗嘴 · Back to AI斗嘴
           </a>
         )}
         {state === 'error' && (
