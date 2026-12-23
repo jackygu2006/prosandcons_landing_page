@@ -1,93 +1,74 @@
 import React from 'react';
-import { FiCpu, FiUsers, FiSmartphone, FiTrendingUp, FiShield, FiZap } from 'react-icons/fi';
+import {
+  FiBookmark,
+  FiCpu,
+  FiImage,
+  FiMessageSquare,
+  FiRepeat,
+  FiUsers,
+} from 'react-icons/fi';
 
 interface Feature {
   icon: React.ReactNode;
   title: string;
   description: string;
-  color: string;
 }
 
 const features: Feature[] = [
   {
-    icon: <FiCpu className="w-8 h-8" />,
-    title: "Proprietary AI Model",
-    description: "Advanced large language model specifically trained for nuanced debate scenarios and balanced analysis.",
-    color: "from-neon-blue to-blue-600"
+    icon: <FiMessageSquare aria-hidden="true" />,
+    title: 'Any topic, instantly debated',
+    description:
+      'Type an opinion, a question or a passing thought. PRO and CON take turns, one argument at a time, without repeating themselves or drifting off-topic.',
   },
   {
-    icon: <FiUsers className="w-8 h-8" />,
-    title: "Dynamic Role-Playing",
-    description: "Real-time, dynamic role-playing capabilities for authentic perspective shifts and comprehensive viewpoints.",
-    color: "from-neon-purple to-purple-600"
+    icon: <FiUsers aria-hidden="true" />,
+    title: 'Cast both sides',
+    description:
+      'Choose a role, a personality and a language style for each debater: 40 roles, 24 personalities and 22 styles. The same motion can sound completely different.',
   },
   {
-    icon: <FiSmartphone className="w-8 h-8" />,
-    title: "User-Friendly Interface",
-    description: "Intuitive and seamless interface designed for effortless engagement and optimal user experience.",
-    color: "from-neon-pink to-pink-600"
+    icon: <FiRepeat aria-hidden="true" />,
+    title: 'Jump in or switch sides',
+    description:
+      'You are the audience, not a spectator. Interject at any time, or tap to switch sides and record the exact reason that changed your mind.',
   },
   {
-    icon: <FiTrendingUp className="w-8 h-8" />,
-    title: "Enhanced Decision Making",
-    description: "Boost your critical thinking skills and make more informed decisions with comprehensive analysis.",
-    color: "from-neon-green to-green-600"
+    icon: <FiImage aria-hidden="true" />,
+    title: 'Extract topics from screenshots',
+    description:
+      'Upload a chat, a news story or a web page. The app reads it and suggests debatable questions, so you can start from something real.',
   },
   {
-    icon: <FiShield className="w-8 h-8" />,
-    title: "Bias Reduction",
-    description: "Minimize cognitive biases by exploring multiple perspectives and challenging your assumptions.",
-    color: "from-yellow-400 to-orange-500"
+    icon: <FiBookmark aria-hidden="true" />,
+    title: 'Save and share debates',
+    description:
+      'Keep a history of every debate, then share a clean snapshot with the topic, both arguments and the running score — no personal information.',
   },
   {
-    icon: <FiZap className="w-8 h-8" />,
-    title: "Real-Time Analysis",
-    description: "Get instant, comprehensive analysis of any topic with lightning-fast AI processing.",
-    color: "from-cyan-400 to-blue-500"
-  }
+    icon: <FiCpu aria-hidden="true" />,
+    title: 'Multiple AI models',
+    description:
+      'Pick a different model for each side. Free models are marked in the app; premium models are available to subscribers. We may add models over time.',
+  },
 ];
 
 const FeaturesSection: React.FC = () => {
   return (
-    <section id="features" className="py-20 bg-gray-50 dark:bg-dark-card">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            <span className="bg-gradient-to-r from-gray-900 to-gray-600 dark:from-white dark:to-gray-300 bg-clip-text text-transparent">
-              Powerful Features
-            </span>
-          </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            Discover the advanced capabilities that make our AI debate assistant the perfect tool for critical thinking and decision making.
-          </p>
+    <section id="features" className="section alt">
+      <div className="wrap">
+        <div className="section-head">
+          <span className="eyebrow">Why Pros And Cons</span>
+          <h2>Not just an answer — both sides</h2>
+          <p>Seeing an argument debated is often clearer than reading a conclusion.</p>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {features.map((feature, index) => (
-            <div
-              key={index}
-              className="group relative p-8 bg-white dark:bg-dark-bg rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-200 dark:border-dark-border"
-            >
-              {/* Gradient Border Effect */}
-              <div className="absolute inset-0 bg-gradient-to-r opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl p-[1px]">
-                <div className={`w-full h-full bg-gradient-to-r ${feature.color} rounded-2xl opacity-20`}></div>
-              </div>
-              
-              <div className="relative z-10">
-                {/* Icon */}
-                <div className={`inline-flex p-3 rounded-xl bg-gradient-to-r ${feature.color} text-white mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                  {feature.icon}
-                </div>
-                
-                {/* Content */}
-                <h3 className="text-xl font-semibold mb-4 text-gray-900 dark:text-white">
-                  {feature.title}
-                </h3>
-                <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-                  {feature.description}
-                </p>
-              </div>
-            </div>
+        <div className="cards">
+          {features.map((feature) => (
+            <article className="card" key={feature.title}>
+              <div className="icon">{feature.icon}</div>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </article>
           ))}
         </div>
       </div>

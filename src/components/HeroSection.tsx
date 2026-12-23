@@ -1,76 +1,54 @@
 import React from 'react';
-import { FiArrowRight, FiZap } from 'react-icons/fi';
+import { FiArrowRight, FiDownload, FiZap } from 'react-icons/fi';
+import { Link } from 'react-router-dom';
 
 const HeroSection: React.FC = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Animated Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 dark:from-dark-bg dark:via-gray-900 dark:to-dark-bg">
-        <div className="absolute inset-0 bg-gradient-to-r from-neon-blue/10 via-neon-purple/10 to-neon-pink/10 animate-gradient"></div>
-      </div>
-      
-      {/* Floating Elements */}
-      <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-neon-blue/20 rounded-full blur-3xl animate-float"></div>
-        <div className="absolute top-3/4 right-1/4 w-96 h-96 bg-neon-purple/20 rounded-full blur-3xl animate-float" style={{animationDelay: '1s'}}></div>
-        <div className="absolute bottom-1/4 left-1/3 w-48 h-48 bg-neon-pink/20 rounded-full blur-3xl animate-float" style={{animationDelay: '2s'}}></div>
-      </div>
-
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="space-y-8">
-          {/* Badge */}
-          <div className="inline-flex items-center space-x-2 px-4 py-2 bg-white/10 dark:bg-white/5 backdrop-blur-sm border border-white/20 dark:border-white/10 rounded-full">
-            <FiZap className="w-4 h-4 text-neon-blue" />
-            <span className="text-sm font-medium text-gray-700 dark:text-gray-300">AI-Powered Debate Assistant</span>
-          </div>
-
-          {/* Main Title */}
-          <h1 className="text-5xl md:text-7xl font-bold leading-tight">
-            <span className="bg-gradient-to-r from-gray-900 via-neon-blue to-neon-purple dark:from-white dark:via-neon-blue dark:to-neon-purple bg-clip-text text-transparent">
-              Pros And Cons
-            </span>
-            <br />
-            <span className="bg-gradient-to-r from-neon-purple via-neon-pink to-neon-blue bg-clip-text text-transparent">
-              by AI
-            </span>
+    <section className="hero">
+      <div className="wrap hero-grid">
+        <div className="hero-copy">
+          <span className="eyebrow">
+            <FiZap aria-hidden="true" />
+            AI debate · iPhone, Android &amp; Web
+          </span>
+          <h1>
+            Hear both sides,<br />
+            <span className="grad">decide better.</span>
           </h1>
-
-          {/* Subtitle */}
-          <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-4xl mx-auto leading-relaxed">
-            Your AI-powered debate assistant that helps you make better decisions by analyzing both sides of any argument.
+          <p className="lead">
+            Type any topic and two AI debaters argue it out — one for, one against. Give each
+            side a role, a personality and a style. Jump in, switch sides, and see what you
+            think once you have heard both.
           </p>
-
-          {/* CTA Button */}
-          <div className="flex flex-col sm:flex-row items-center justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+          <div className="hero-actions">
             <a
+              className="btn btn-primary"
               href="https://app.prosandcons.ai"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center space-x-3 px-8 py-4 bg-gradient-to-r from-neon-blue to-neon-purple text-white font-semibold rounded-xl hover:shadow-2xl hover:shadow-neon-blue/25 transition-all duration-300 transform hover:scale-105 hover:-translate-y-1"
             >
-              <span className="text-lg">Try for Free</span>
-              <FiArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+              <span>Launch web app</span>
+              <FiArrowRight aria-hidden="true" />
             </a>
-            
-            <div className="text-sm text-gray-500 dark:text-gray-400">
-              No credit card required
-            </div>
+            <Link className="btn btn-ghost" to="/download">
+              <FiDownload aria-hidden="true" />
+              <span>Download app</span>
+            </Link>
           </div>
+          <div className="hero-meta">
+            <span>iPhone &amp; iPad</span>
+            <span>Android</span>
+            <span>3-day free trial</span>
+            <span>No credit card required</span>
+          </div>
+        </div>
 
-          {/* Stats */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16 pt-16 border-t border-gray-200 dark:border-dark-border">
-            <div className="text-center">
-              <div className="text-3xl font-bold text-neon-blue">40</div>
-              <div className="text-gray-600 dark:text-gray-400">Debate Roles</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-neon-purple">24</div>
-              <div className="text-gray-600 dark:text-gray-400">Personalities</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-neon-pink">22</div>
-              <div className="text-gray-600 dark:text-gray-400">Language Styles</div>
-            </div>
+        <div className="hero-art" aria-hidden="true">
+          <div className="phone phone-a">
+            <img src="/screenshots/debate.jpg" alt="" />
+          </div>
+          <div className="phone phone-b">
+            <img src="/screenshots/topic-setup.jpg" alt="" />
           </div>
         </div>
       </div>

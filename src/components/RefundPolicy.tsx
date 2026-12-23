@@ -6,14 +6,15 @@ const RefundPolicy: React.FC = () => {
     <LegalShell
       title="Refund Policy"
       effective="December 19, 2026"
-      updated="December 19, 2026"
+      updated="December 21, 2026"
       intro={
         <Callout>
           <p>
-            <strong>Short version:</strong> Pros And Cons Pro is a subscription sold through
-            three different payment channels. Where you bought it decides who issues the
-            refund: Apple for the App Store, Google for Google Play, and Paddle (our merchant
-            of record) for subscriptions bought on the web from our Android APK.
+            <strong>Short version:</strong> Pros And Cons Pro is sold through Apple for the
+            App Store, Google for Google Play, and redeem codes for Android APK / web
+            access. Where you bought it decides who issues the refund: Apple for the App
+            Store, Google for Google Play, and the seller of the redeem code for
+            redeem-code access.
           </p>
         </Callout>
       }
@@ -35,9 +36,9 @@ const RefundPolicy: React.FC = () => {
           Refunds are issued by Google under the Google Play refund policy.
         </LI>
         <LI>
-          <strong>Android APK — Paddle (web checkout):</strong> the purchase is handled by{' '}
-          <strong>Paddle.com</strong>, our merchant of record. Refunds for these
-          subscriptions are handled by Paddle as described in section 3 below.
+          <strong>Android APK / web — redeem code:</strong> access is provided by a redeem
+          code. Redeem codes are single-use and do not renew automatically. Refund
+          requests are handled as described in section 3 below.
         </LI>
       </UL>
 
@@ -63,22 +64,21 @@ const RefundPolicy: React.FC = () => {
         .
       </P>
 
-      <H2 id="paddle">3. Android APK subscriptions (Paddle web checkout)</H2>
+      <H2 id="redeem">3. Android APK / web access (redeem codes)</H2>
       <P>
-        When you subscribe from the Android APK distributed on prosandcons.ai, your
-        payment is processed by <strong>Paddle.com Market Ltd</strong> as merchant of
-        record. Paddle handles the billing, the invoice and the refund.
+        Redeem codes are single-use digital codes. They do not renew automatically. If you
+        purchased a redeem code and it does not work, contact us at{' '}
+        <Email address="guqianfeng@gmail.com" /> with the code and proof of purchase.
       </P>
       <UL>
         <LI>
-          <strong>Cancel any time.</strong> You can cancel from the Paddle customer portal
-          (Settings → Manage subscription in the App). Cancelling stops future renewals;
-          you keep Pro access until the end of the period you have already paid for.
+          <strong>No auto-renewal.</strong> Redeem codes do not renew automatically. When
+          the code's period ends, Pro access ends unless you redeem another code.
         </LI>
         <LI>
-          <strong>14-day refund for a first purchase.</strong> If you are a new subscriber
-          and you have not used the subscription materially, you may request a full refund
-          within 14 days of your first payment.
+          <strong>Unused codes.</strong> Refund requests for unused codes are reviewed case
+          by case by the seller of the code. Used codes are generally non-refundable except
+          where required by law.
         </LI>
         <LI>
           <strong>Statutory rights.</strong> Nothing in this policy limits any statutory
@@ -86,23 +86,17 @@ const RefundPolicy: React.FC = () => {
           example the EU right of withdrawal for digital services).
         </LI>
         <LI>
-          <strong>How to request.</strong> Email{' '}
-          <Email address="guqianfeng@gmail.com" /> or contact Paddle support at{' '}
-          <Ext href="https://paddle.net">paddle.net</Ext>, quoting the email address used
-          at checkout. We aim to reply within 2 business days.
-        </LI>
-        <LI>
-          <strong>Approved refunds</strong> are returned to the original payment method;
-          timing depends on your bank or payment provider (usually 5–10 business days).
+          <strong>How to request.</strong> Email <Email address="guqianfeng@gmail.com" />.
+          We aim to reply within 2 business days.
         </LI>
       </UL>
 
       <H2 id="renewals">4. Renewals</H2>
       <P>
-        Subscriptions renew automatically unless cancelled before the renewal date. We do
-        not usually refund charges for a period that has already started, except where
-        required by law or where the charge was made in error. If you did not intend to
-        renew, contact us as soon as possible and we will review your request.
+        App Store and Google Play subscriptions renew automatically unless cancelled before
+        the renewal date. Redeem codes do not renew automatically. We do not usually refund
+        charges for a period that has already started, except where required by law or
+        where the charge was made in error.
       </P>
 
       <H2 id="chargebacks">5. Chargebacks</H2>

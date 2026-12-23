@@ -1,5 +1,4 @@
-import React, { useState } from 'react';
-import { FiChevronDown } from 'react-icons/fi';
+import React from 'react';
 
 interface QA {
   q: string;
@@ -13,7 +12,7 @@ const faqs: QA[] = [
   },
   {
     q: 'Which platforms and languages are supported?',
-    a: 'The app is available for iPhone, iPad and Android, in English, 简体中文 and 繁體中文. It follows your device language.',
+    a: 'The app is available for iPhone, iPad, Android and the web, in English, 简体中文 and 繁體中文. It follows your device language.',
   },
   {
     q: 'Which AI models does it use?',
@@ -46,8 +45,6 @@ const faqs: QA[] = [
 ];
 
 const FAQSection: React.FC = () => {
-  const [open, setOpen] = useState<number | null>(0);
-
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -59,54 +56,24 @@ const FAQSection: React.FC = () => {
   };
 
   return (
-    <section id="faq" className="py-20 bg-white dark:bg-dark-bg">
+    <section id="faq" className="section alt">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-14">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            <span className="bg-gradient-to-r from-gray-900 to-gray-600 dark:from-white dark:to-gray-300 bg-clip-text text-transparent">
-              Frequently asked questions
-            </span>
-          </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            Everything you might want to know before your first debate.
-          </p>
+      <div className="wrap">
+        <div className="section-head">
+          <span className="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+          <p>Everything you might want to know before your first debate.</p>
         </div>
-
-        <div className="space-y-4">
-          {faqs.map((item, index) => {
-            const isOpen = open === index;
-            return (
-              <div
-                key={item.q}
-                className="rounded-2xl border border-gray-200 dark:border-dark-border bg-gray-50 dark:bg-dark-card"
-              >
-                <button
-                  type="button"
-                  onClick={() => setOpen(isOpen ? null : index)}
-                  aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-4 text-left px-6 py-5"
-                >
-                  <span className="text-lg font-semibold text-gray-900 dark:text-white">
-                    {item.q}
-                  </span>
-                  <FiChevronDown
-                    className={`w-5 h-5 shrink-0 text-gray-500 dark:text-gray-400 transition-transform duration-300 ${
-                      isOpen ? 'rotate-180' : ''
-                    }`}
-                  />
-                </button>
-                {isOpen && (
-                  <div className="px-6 pb-6 text-gray-600 dark:text-gray-400 leading-relaxed">
-                    {item.a}
-                  </div>
-                )}
-              </div>
-            );
-          })}
+        <div className="faq">
+          {faqs.map((item, index) => (
+            <details key={item.q} open={index === 0}>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
         </div>
       </div>
     </section>

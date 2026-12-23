@@ -1,135 +1,62 @@
 import React from 'react';
-import { FiGithub, FiTwitter, FiExternalLink } from 'react-icons/fi';
+import { FiExternalLink, FiGithub, FiTwitter } from 'react-icons/fi';
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
-  const footerLinks = {
-    product: [
-      { name: 'Features', href: '#features', isExternal: false },
-      { name: 'Screenshots', href: '#screenshots', isExternal: false },
-      { name: 'How it works', href: '#how-it-works', isExternal: false },
-      { name: 'FAQ', href: '#faq', isExternal: false },
-    ],
-    legal: [
-      { name: 'Privacy Policy', href: '/privacy', isExternal: false, openInNewTab: true },
-      { name: 'Terms of Service', href: '/terms', isExternal: false, openInNewTab: true },
-      { name: 'Refund Policy', href: '/refund', isExternal: false, openInNewTab: true },
-      { name: 'Support', href: 'https://jackygu2006.github.io/prosandcons-legal/support.html', isExternal: true, openInNewTab: true },
-      { name: 'EULA', href: 'https://jackygu2006.github.io/prosandcons-legal/eula.html', isExternal: true, openInNewTab: true },
-      { name: 'Contact', href: 'mailto:guqianfeng@gmail.com', isExternal: true, openInNewTab: false },
-    ]
-  };
-
-  const socialLinks = [
-    {
-      name: 'GitHub',
-      href: 'https://github.com/rozario-dev',
-      icon: <FiGithub className="w-5 h-5" />
-    },
-    {
-      name: 'Twitter',
-      href: 'https://x.com/prosandcons_ai',
-      icon: <FiTwitter className="w-5 h-5" />
-    }
-  ];
-
-  const renderLink = (link: any) => {
-    const className = "text-gray-400 hover:text-white transition-colors duration-300 flex items-center space-x-1";
-    
-    if (link.openInNewTab) {
-      return (
-        <a
-          href={link.href}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={className}
-        >
-          <span>{link.name}</span>
-          <FiExternalLink className="w-3 h-3" />
-        </a>
-      );
-    }
-    
-    return (
-      <a href={link.href} className={className}>
-        <span>{link.name}</span>
-        {link.href.startsWith('http') && <FiExternalLink className="w-3 h-3" />}
-      </a>
-    );
-  };
-
   return (
-    <footer className="bg-gray-900 dark:bg-black text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* Brand Section */}
-          <div className="lg:col-span-2">
-            <div className="flex items-center space-x-3 mb-6">
-              <img 
-                src="/images/app-icon.png" 
-                alt="Pros And Cons AI" 
-                className="h-10 w-10 rounded-lg"
-              />
-              <span className="text-2xl font-bold bg-gradient-to-r from-neon-blue to-neon-purple bg-clip-text text-transparent">
-                Pros And Cons
-              </span>
-            </div>
-            <p className="text-gray-400 mb-6 max-w-md leading-relaxed">
-              Your AI-powered debate assistant that helps you make better decisions by analyzing both sides of any argument. Transform your critical thinking with advanced AI technology.
-            </p>
-            
-            {/* Social Links */}
-            <div className="flex items-center space-x-4">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.name}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-2 bg-gray-800 hover:bg-gray-700 rounded-lg transition-colors duration-300 hover:text-neon-blue"
-                  aria-label={social.name}
-                >
-                  {social.icon}
-                </a>
-              ))}
-            </div>
-          </div>
-
-          {/* Product Links */}
-          <div>
-            <h3 className="text-lg font-semibold mb-6">Product</h3>
-            <ul className="space-y-3">
-              {footerLinks.product.map((link) => (
-                <li key={link.name}>
-                  {renderLink(link)}
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Legal Links */}
-          <div>
-            <h3 className="text-lg font-semibold mb-6">Legal</h3>
-            <ul className="space-y-3">
-              {footerLinks.legal.map((link) => (
-                <li key={link.name}>
-                  {renderLink(link)}
-                </li>
-              ))}
-            </ul>
-          </div>
+    <footer className="site-footer">
+      <div className="wrap">
+        <div className="footer-grid">
+          <a className="footer-brand" href="/">
+            <img src="/images/app-icon.png" alt="" />
+            <span>Pros And Cons</span>
+          </a>
+          <nav className="footer-links" aria-label="Footer links">
+            <a href="/#features">Features</a>
+            <a href="/#screenshots">Screenshots</a>
+            <a href="/#how-it-works">How it works</a>
+            <a href="/#faq">FAQ</a>
+            <a href="/pricing.html">Pricing</a>
+            <a href="/download">Download</a>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms of Service</a>
+            <a href="/refund">Refund Policy</a>
+            <a
+              href="https://jackygu2006.github.io/prosandcons-legal/support.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Support
+            </a>
+            <a href="mailto:guqianfeng@gmail.com">Contact</a>
+            <a
+              href="https://github.com/rozario-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <FiGithub aria-hidden="true" />
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://x.com/prosandcons_ai"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X / Twitter"
+            >
+              <FiTwitter aria-hidden="true" />
+              <span>X</span>
+              <FiExternalLink aria-hidden="true" />
+            </a>
+          </nav>
         </div>
-
-        {/* Bottom Section */}
-        <div className="border-t border-gray-800 mt-12 pt-8">
-          <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
-            <div className="text-gray-400 text-sm">
-              © {currentYear} ProsAndCons. All rights reserved.
-            </div>
-            
-            <div />
-          </div>
+        <div className="footer-meta">
+          <span>© {currentYear} Pros And Cons. All rights reserved.</span>
+          <span>AI output may be inaccurate and is not professional advice.</span>
+          <span>
+            <a href="mailto:guqianfeng@gmail.com">guqianfeng@gmail.com</a>
+          </span>
         </div>
       </div>
     </footer>

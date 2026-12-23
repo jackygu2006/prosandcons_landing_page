@@ -38,7 +38,7 @@ const PrivacyPolicy: React.FC = () => {
     >
       <P>
         This Privacy Policy explains what personal information Pros And Cons (the
-        “App”, also published in Chinese as “AI开杠” / “AI開槓”) collects, how we use
+        “App”, also published as “AI斗嘴” / “AI鬥嘴” / “AI 말다툼”) collects, how we use
         it, who we share it with, how long we keep it and the choices you have. It
         applies to the App for iOS and Android and to prosandcons.ai (together, the
         “Service”).
