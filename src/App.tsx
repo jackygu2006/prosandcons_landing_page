@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import HeroSection from './components/HeroSection';
+import MissionSection from './components/MissionSection';
 import FeaturesSection from './components/FeaturesSection';
 import ScreenshotsSection from './components/ScreenshotsSection';
 import HowItWorksSection from './components/HowItWorksSection';
@@ -17,6 +18,7 @@ import RefundPolicy from './components/RefundPolicy';
 const HomePage: React.FC = () => (
   <main>
     <HeroSection />
+    <MissionSection />
     <FeaturesSection />
     <ScreenshotsSection />
     <HowItWorksSection />

@@ -18,7 +18,8 @@ const HeroSection: React.FC = () => {
           <p className="lead">
             Type any topic and two AI debaters argue it out — one for, one against. Give each
             side a role, a personality and a style. Jump in, switch sides, and see what you
-            think once you have heard both.
+            think once you have heard both. Not to pick a winner for you — to help you see the
+            question more clearly.
           </p>
           <div className="hero-actions">
             <a
