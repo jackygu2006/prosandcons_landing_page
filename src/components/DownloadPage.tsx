@@ -29,7 +29,7 @@ const DownloadPage: React.FC = () => {
             </p>
             <div className="file-meta">
               <div>
-                <b>Version</b>1.4.54 (Build 71)
+                <b>Version</b>1.4.55 (Build 72)
               </div>
               <div>
                 <b>Requires</b>Android 7.0+
@@ -43,7 +43,7 @@ const DownloadPage: React.FC = () => {
               </div>
               <div style={{ gridColumn: '1 / -1' }}>
                 <b>SHA-256</b>
-                <code>48a9043be7e98e3d601907fc15be761b8b86a60f582f19a8cab2a51a4390cc30</code>
+                <code>f50f4524f764663bed851af9fe72a95c78e57972377331a895b36f91ce487d79</code>
               </div>
             </div>
             <div className="download-actions">
@@ -91,14 +91,14 @@ const DownloadPage: React.FC = () => {
             </p>
             <div className="file-meta">
               <div>
-                <b>Version</b>1.4.54 (Build 71)
+                <b>Version</b>1.4.55 (Build 72)
               </div>
               <div>
                 <b>Size</b>~56 MB
               </div>
               <div style={{ gridColumn: '1 / -1' }}>
                 <b>SHA-256</b>
-                <code>50eef069bffef910a9470ca015b5854418ce9c22ff9dc0079d39f155040eba9a</code>
+                <code>9a0dc0a71d19bcbd53f48d9df601362151ed426abb01bd3050ca25aeb1b0123b</code>
               </div>
             </div>
             <div className="download-actions">
